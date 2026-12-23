@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AI Tool Finder 2026">
-  <rect width="512" height="512" rx="112" fill="#6d28d9"/>
-  <text x="256" y="256" dy=".35em" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="200" font-weight="800" fill="#ffffff">AI</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Top 10 AI Tools Finder icon"><rect width="512" height="512" rx="112" fill="#6d28d9"/><circle cx="230" cy="230" r="86" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M294 294l72 72" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M230 186l11 33 33 11-33 11-11 33-11-33-33-11 33-11z" fill="#ddd6fe" stroke="#ddd6fe" stroke-width="8" stroke-linejoin="round"/></svg>
