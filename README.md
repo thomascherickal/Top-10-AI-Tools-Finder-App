@@ -45,7 +45,9 @@ graph TD
 
 * **`/index.html`** — The compiled monolithic single-page application. This is the production asset for users and deployment.
 * **`/index.css`** — The global stylesheet housing variables, linear card gradients, custom neon category color definitions, sliders, and responsive layout queries.
-* **`/app.js`** — The raw segregated clientside script implementing the constraint matching, scoring algorithms, details modals, and explorer card grid routines.
+* **`/js/*.js`** — Small modules (each under 100 lines) for the scoring engine, categories, details dialog, search, ranked results, explorer grid and start-up.
+* **`/data/tools.json`** — The 1,000-tool catalog, loaded when the page starts.
+* **`/archive/`** — Earlier scripts kept as text files (`app.js.txt`, `temp_script.js.txt`); they are not loaded.
 * **`/tools_db.txt`** — The plain-text database containing all 1,000 active, latest-version AI tools (80 in LLM/Chat + 920 across 15 specialized categories, updated **November 2026**, with discontinued tools like Sora, Tome, Phind, Supermaven, MirrorThink, and MonkeyLearn removed) with scores, prices, descriptions, and exactly three web-grounded reviews (two positive, one negative) each.
 * **`/package.json`** — Standard npm metadata providing local developer serving scripts.
 * **`/compile_html.py`** — The Python compiler pipeline that parses `tools_db.txt` and compiles the production `index.html` asset.

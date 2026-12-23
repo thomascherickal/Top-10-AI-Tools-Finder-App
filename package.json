@@ -2,13 +2,16 @@
   "name": "top-10-ai-tools-finder",
   "version": "2.1.0",
   "description": "An interactive glassmorphic utility matching and rating 1,000 active AI tools (80 LLMs) grouped across 20 categories, backed by a plain-text database (Updated November 2026).",
-  "main": "app.js",
+  "main": "js/main.js",
   "scripts": {
     "dev": "npx -y http-server . -p 8080",
     "test": "node --test tests/*.test.js",
-    "test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude='tests/**' --test-coverage-include='*.js' --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 tests/*.test.js"
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude='tests/**' --test-coverage-include='*.js' --test-coverage-include='js/*.js' --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 tests/*.test.js",
+    "check:lines": "node scripts/check-lines.js"
   },
   "author": "Thomas Cherickal",
-  "license": "ISC",
-  "dependencies": {}
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
 }
