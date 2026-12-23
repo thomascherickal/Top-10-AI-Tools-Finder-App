@@ -1,5 +1,5 @@
 /* Offline support for AI Tool Finder 2026: the app shell is cached on install, pages load network-first, assets stale-while-revalidate. */
-const CACHE = 'ai-tool-finder-v2';
+const CACHE = 'ai-tool-finder-v3';
 const SHELL = ["./", "index.html", "manifest.webmanifest", "pwa-register.js", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "js/state.js", "js/score.js", "js/categories.js", "js/modal.js", "js/search.js", "js/results.js", "js/grid.js", "js/init.js", "js/main.js", "data/tools.json"];
 const STATIC_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'cdn.tailwindcss.com', 'unpkg.com'];
 
