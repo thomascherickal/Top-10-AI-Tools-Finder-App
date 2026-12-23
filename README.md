@@ -109,3 +109,9 @@ python3 compile_html.py
 * **Consulting:** [📅 Book a 1-on-1 Consult](https://topmate.io/thomascherickal)
 * **Products:** [🛒 Digital Products Store](https://thomascherickal.gumroad.com)
 * **Exclusive Content:** [🎗 Patreon Page](https://www.patreon.com/thomascherickal)
+
+## Install as an app
+
+This app is a Progressive Web App. Open it in Chrome, Edge or Samsung Internet and choose **Install app** from the address bar or menu, or in Safari on iPhone and iPad tap **Share → Add to Home Screen**. After the first visit it also opens offline.
+
+It is listed in the [PWA App Store](https://thomascherickal.github.io/PWA-App-Store/) with all of Thomas Cherickal's apps.
